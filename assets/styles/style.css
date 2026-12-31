@@ -426,6 +426,11 @@ section h2 {
   border: 1px solid var(--accent);
 }
 
+.project-status--available {
+  color: #3ddc84;
+  border-color: #3ddc84;
+}
+
 .project-tech {
   display: flex;
   justify-content: center;
