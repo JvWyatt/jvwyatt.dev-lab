@@ -427,7 +427,8 @@ section h2 {
 }
 
 .project-status--available {
-  color: #3ddc84;
+  color: #0b2e1a;
+  background: #3ddc84;
   border-color: #3ddc84;
 }
 
